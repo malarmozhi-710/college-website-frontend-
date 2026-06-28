@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <meta name="theme-color" content="#0a1f44" >
+    <meta name="description" content="Westfield College — a modern university shaping curious, courageous leaders since 1875." >
+    <title>Westfield College — Learn boldly. Live thoughtfully.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Topbar -->
+    <div class="topbar">
+      <div class="container">
+        <div class="tb-left">
+          <span><i class="fa-solid fa-location-dot"></i>123 Heritage Ave, Westfield</span>
+          <span><i class="fa-regular fa-clock"></i>Mon–Fri · 8am–6pm</span>
+        </div>
+        <div class="tb-right">
+          <a href="tel:+15555550111"><i class="fa-solid fa-phone"></i>+1 (555) 555-0111</a>
+          <a href="mailto:hello@westfield.edu"><i class="fa-regular fa-envelope"></i>hello@westfield.edu</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="nav" data-testid="site-nav">
+      <div class="container">
+        <a href="/index.html" class="brand" data-testid="brand-link">
+          <span class="brand-mark">W</span>
+          <span class="brand-name">Westfield <small>College · Est. 1875</small></span>
+        </a>
+        <nav class="nav-links" data-testid="nav-links">
+          <a href="/index.html" class="active" data-testid="nav-home">Home</a>
+          <a href="/about.html" data-testid="nav-about">About</a>
+          <a href="/academics.html" data-testid="nav-academics">Academics</a>
+          <a href="/admissions.html" data-testid="nav-admissions">Admissions</a>
+          <a href="/campus-life.html" data-testid="nav-campus">Campus Life</a>
+          <a href="/news.html" data-testid="nav-news">News</a>
+          <a href="/gallery.html" data-testid="nav-gallery">Gallery</a>
+          <a href="/contact.html" data-testid="nav-contact">Contact</a>
+          <a href="/admissions.html" class="nav-cta" data-testid="nav-apply">Apply Now</a>
+        </nav>
+        <button class="nav-toggle" aria-label="Open menu" data-testid="nav-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-text reveal">
+          <span class="eyebrow">A liberal arts university · since 1875</span>
+          <h1>Learn boldly.<br/><em>Live thoughtfully.</em></h1>
+          <p class="lede">At Westfield College we believe a great education is more than degrees and grades — it is the lifelong practice of asking better questions, and the courage to act on the answers.</p>
+          <div class="hero-actions">
+            <a href="/admissions.html" class="btn btn--primary" data-testid="hero-apply"><span>Begin your application</span><i class="fa-solid fa-arrow-right"></i></a>
+            <a href="/academics.html" class="btn btn--ghost" data-testid="hero-explore">Explore programs</a>
+          </div>
+          <div class="hero-meta">
+            <div class="item"><div class="num" data-count="150" data-suffix="+">0</div><div class="lab">Years of teaching</div></div>
+            <div class="item"><div class="num" data-count="86" data-suffix="">0</div><div class="lab">Programs of study</div></div>
+            <div class="item"><div class="num" data-count="11500" data-suffix="">0</div><div class="lab">Students enrolled</div></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal delay-2">
+          <img src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&w=900&q=80" alt="Westfield campus library at dusk" />
+          <div class="badge">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <div class="t">96% placement</div>
+              <div class="s">within 6 months of graduating</div>
+            </div>
+          </div>
+          <div class="quote">
+            “The teachers actually know me.”
+            <span>— Ada, Class of 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container">
+        <div class="grid">
+          <div class="stat reveal"><div class="num" data-count="14" data-suffix=":1">0</div><div class="lab">Student-to-faculty ratio</div></div>
+          <div class="stat reveal delay-1"><div class="num" data-count="320" data-suffix="+">0</div><div class="lab">Student-led organisations</div></div>
+          <div class="stat reveal delay-2"><div class="num" data-count="42" data-suffix="">0</div><div class="lab">Countries represented</div></div>
+          <div class="stat reveal delay-3"><div class="num" data-count="98" data-suffix="%">0</div><div class="lab">Receive financial aid</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs preview -->
+    <section class="section">
+      <div class="container">
+        <div class="s-head">
+          <div class="reveal">
+            <span class="eyebrow">Schools & departments</span>
+            <h2>Eight schools.<br/>One radical idea: <em style="font-style:italic;color:var(--navy-700);">teach humans.</em></h2>
+          </div>
+          <p class="reveal delay-1">From quantum computing to comparative literature, our programs are designed around mentorship, real-world projects, and a stubborn belief in interdisciplinary thinking.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=720&q=80" alt="Engineering" /></div>
+            <div class="body">
+              <span class="tag">School of Engineering</span>
+              <h3>Engineering & Robotics</h3>
+              <p>Hands-on labs, industry capstones, and a robotics team that just won the national cup — twice.</p>
+              <a href="/academics.html" class="more" data-testid="card-engineering">Discover programs <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card reveal delay-1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?auto=format&fit=crop&w=720&q=80" alt="Business" /></div>
+            <div class="body">
+              <span class="tag">School of Business</span>
+              <h3>Business & Economics</h3>
+              <p>Live consulting projects with Fortune 500 partners. Ethics built into the core, not bolted on.</p>
+              <a href="/academics.html" class="more" data-testid="card-business">Discover programs <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card reveal delay-2">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=720&q=80" alt="Arts" /></div>
+            <div class="body">
+              <span class="tag">College of Arts</span>
+              <h3>Arts & Humanities</h3>
+              <p>Five studios, a black-box theatre, and a printing press older than the state — all open to every student.</p>
+              <a href="/academics.html" class="more" data-testid="card-arts">Discover programs <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=720&q=80" alt="Sciences" /></div>
+            <div class="body">
+              <span class="tag">School of Sciences</span>
+              <h3>Natural Sciences</h3>
+              <p>Undergraduate research isn't a perk here — it's a requirement. Publish before you graduate.</p>
+              <a href="/academics.html" class="more" data-testid="card-sciences">Discover programs <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card reveal delay-1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1576267423445-b2e0074d68a4?auto=format&fit=crop&w=720&q=80" alt="Medicine" /></div>
+            <div class="body">
+              <span class="tag">School of Medicine</span>
+              <h3>Health & Medicine</h3>
+              <p>Clinical rotations from year one. Our teaching hospital sees 60,000 patients a year.</p>
+              <a href="/academics.html" class="more" data-testid="card-medicine">Discover programs <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="card reveal delay-2">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=720&q=80" alt="Computer Science" /></div>
+            <div class="body">
+              <span class="tag">School of Computing</span>
+              <h3>Computer Science & AI</h3>
+              <p>Build with the people building the future — three of our faculty hold ACM Turing Award nominations.</p>
+              <a href="/academics.html" class="more" data-testid="card-cs">Discover programs <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+        <div class="text-center mt-40 reveal">
+          <a href="/academics.html" class="btn btn--ghost" data-testid="programs-all">View all 86 programs <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature: Campus -->
+    <section class="section section--warm">
+      <div class="container">
+        <div class="feature">
+          <div class="feature-media reveal">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80" alt="Campus quad" />
+          </div>
+          <div class="reveal delay-1">
+            <span class="eyebrow">Life at Westfield</span>
+            <h2 class="mt-12">A campus that <em style="font-style:italic;">feels like home</em>, with the resources of a research city.</h2>
+            <p class="lede mt-24">340 acres of woodland, three libraries, an observatory, a fully-equipped maker space, and a community of 11,500 students who genuinely show up for each other.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i><span><strong>96% of first-years</strong> live on-campus in one of 14 residence colleges, each with its own dining hall and traditions.</span></li>
+              <li><i class="fa-solid fa-check"></i><span><strong>320+ clubs</strong> from quiz bowl to climate justice. Don't see yours? Start one — we'll fund the first year.</span></li>
+              <li><i class="fa-solid fa-check"></i><span><strong>Wellness-first</strong> design: free therapy, fitness centres in every quad, and a four-day reading week.</span></li>
+            </ul>
+            <a href="/campus-life.html" class="btn btn--primary" data-testid="campus-cta">See campus life <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="testimonial">
+      <div class="container">
+        <div class="reveal">
+          <div class="quote-mark">“</div>
+          <blockquote>
+            I came to Westfield expecting a degree. I'm leaving with a lab, a startup, a pair of professors who write my recommendations like they actually know me — and three friends I'd take a bullet for. The college didn't just educate me. It rewired what I think is possible.
+          </blockquote>
+          <cite>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80" alt="Maya Chen" />
+            <div>
+              <div class="who">Maya Chen</div>
+              <div class="role">Class of 2024 · Neuroscience &amp; Philosophy · Now at Stanford Medicine</div>
+            </div>
+          </cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- News preview -->
+    <section class="section">
+      <div class="container">
+        <div class="s-head">
+          <div class="reveal">
+            <span class="eyebrow">News & Events</span>
+            <h2 class="mt-12">What's happening on campus</h2>
+          </div>
+          <p class="reveal delay-1">Lectures, exhibitions, tournaments, breakthroughs. A snapshot of the week ahead at Westfield.</p>
+        </div>
+        <div class="news-list">
+          <article class="news-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=700&q=80" alt="" /></div>
+            <div class="meta">Research · Dec 14, 2025</div>
+            <h3><a href="/news.html">Westfield team publishes breakthrough on protein folding in <em>Nature</em></a></h3>
+            <p>The four-year collaboration with the medical school could change how we model neurodegenerative disease.</p>
+          </article>
+          <article class="news-item reveal delay-1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=700&q=80" alt="" /></div>
+            <div class="meta">Event · Dec 19, 2025</div>
+            <h3><a href="/news.html">Winter Concert: the Symphony performs Sibelius and Florence Price</a></h3>
+            <p>Free for students and the local community. Doors open 6:30pm at Hartwell Hall.</p>
+          </article>
+          <article class="news-item reveal delay-2">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="" /></div>
+            <div class="meta">Admissions · Jan 5, 2026</div>
+            <h3><a href="/news.html">Early decision letters posted — and the cohort looks remarkable</a></h3>
+            <p>1,240 students admitted from 38 countries. We can't wait to meet them in August.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+      <div class="container">
+        <div>
+          <span class="eyebrow" style="color: var(--accent-2);">Applications open · Fall 2026</span>
+          <h2 class="mt-12">Your story starts <em style="font-style:italic;">here</em>.</h2>
+          <p>Early decision deadline: <strong>Nov 1</strong>. Regular decision: <strong>Jan 15</strong>.</p>
+        </div>
+        <a href="/admissions.html" class="btn btn--gold" data-testid="bottom-cta-apply">Start your application <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <div class="brand">
+              <span class="brand-mark">W</span>
+              <span class="brand-name">Westfield <small>College · Est. 1875</small></span>
+            </div>
+            <p>A residential liberal arts and research university shaping thoughtful, capable graduates for a complex world.</p>
+            <div class="socials">
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+          </div>
+          <div>
+            <h4>Study</h4>
+            <ul>
+              <li><a href="/academics.html">Undergraduate</a></li>
+              <li><a href="/academics.html">Graduate</a></li>
+              <li><a href="/academics.html">Online &amp; continuing</a></li>
+              <li><a href="/admissions.html">How to apply</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Campus</h4>
+            <ul>
+              <li><a href="/campus-life.html">Residential life</a></li>
+              <li><a href="/campus-life.html">Athletics</a></li>
+              <li><a href="/gallery.html">Photo tour</a></li>
+              <li><a href="/news.html">Events calendar</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="/contact.html">Contact us</a></li>
+              <li><a href="/about.html">Visit campus</a></li>
+              <li><a href="/contact.html">Request info</a></li>
+              <li><a href="#">Alumni network</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>© <span data-year></span> Westfield College. All rights reserved.</div>
+          <div>123 Heritage Ave, Westfield · Accessibility · Privacy · Cookies</div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
